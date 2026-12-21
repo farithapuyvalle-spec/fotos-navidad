@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Elegir fotos navideñas</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c0908;--ink:#fbf3ea;--mute:#bfb0a3;--luz:#ffb03a;--rojo:#e5281e;--pl:#1d1715}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Archivo,Arial,sans-serif;padding-bottom:100px;overflow-x:clip}
+button,a.b{font:600 16px Archivo,Arial,sans-serif;color:inherit;border:0;background:none;min-height:44px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--luz);outline-offset:2px}
+header{padding:28px 16px 16px;max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.05;font-weight:800;margin:0 0 8px}p{margin:0;color:var(--mute);max-width:56ch}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;gap:8px;padding:8px 16px;max-width:1240px;margin:auto}
+nav button{padding:0 16px;border-radius:22px;background:var(--pl)}nav [aria-pressed=true]{background:var(--ink);color:#0c0908}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,45%),1fr));gap:4px;padding:4px;max-width:1240px;margin:auto}
+.t{position:relative;aspect-ratio:9/16;background:var(--pl)}.t>button:first-child{display:block;width:100%;height:100%;padding:0}
+.t img{width:100%;height:100%;object-fit:contain;display:block}
+.n{position:absolute;left:8px;bottom:8px;font-size:14px;font-weight:600;text-shadow:0 0 4px #000,0 0 4px #000;pointer-events:none}
+.x{position:absolute;right:6px;top:6px;width:46px;height:46px;border-radius:50%;background:#000b!important;border:2px solid #fff!important;font-size:20px!important;line-height:1}
+.fuera .x{background:var(--luz)!important;color:#000}
+#nada{padding:48px 16px;text-align:center;margin:auto}
+footer{position:fixed;inset:auto 0 0;background:var(--pl);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:center;z-index:3}
+.b{background:var(--luz)!important;color:#120a00!important;border-radius:10px;padding:0 20px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:50px!important}
+#st{font-size:14px;color:var(--mute);max-width:110px}
+.s{background:#382d29;border-radius:10px;padding:0 18px;min-height:50px!important}
+#v,#e{position:fixed;inset:0;z-index:5;background:#000;display:flex;flex-direction:column}
+#v img{flex:1;min-height:0;width:100%;object-fit:contain;touch-action:pan-y pinch-zoom}
+.fila{display:flex;gap:8px;padding:10px 12px;align-items:center;justify-content:center}.fila #vn{flex:1}
+#vx{flex:1;max-width:320px;background:var(--rojo)!important;color:#fff!important}#vx.r{background:var(--luz)!important;color:#120a00!important}
+#e{background:#000d;justify-content:flex-end;align-items:center}
+#e>div{background:var(--pl);width:100%;max-width:560px;border-radius:18px 18px 0 0;padding:24px 16px 28px;display:grid;gap:12px}
+h2{margin:0;font-size:26px;line-height:1.1}
+textarea{width:100%;height:110px;background:#0c0908;color:var(--ink);border:1px solid #57483f;border-radius:10px;padding:10px;font:16px Archivo,Arial}
+</style></head><body>
+<header><h1>Elige tus fotos</h1><p>Toca la ✕ en las que no te gusten. Toca una foto para verla en grande. Están sin editar: el color y la luz se arreglan después.</p></header>
+<nav><button id="t0" aria-pressed="true"></button><button id="t1" aria-pressed="false"></button></nav>
+<main id="g"></main><p id="nada" hidden></p>
+<footer><button class="s" id="un" hidden>Deshacer</button><button class="b" id="fin">Ya terminé</button></footer>
+<div id="v" role="dialog" aria-label="Foto en grande" hidden><div class="fila"><span id="vn"></span><button class="s" id="vc">Cerrar</button></div><img id="vi" alt=""><div class="fila"><button class="s" id="va" aria-label="Anterior">‹</button><button class="b" id="vx"></button><button class="s" id="vs" aria-label="Siguiente">›</button></div></div>
+<div id="e" role="dialog" aria-label="Terminar selección" hidden><div><h2 id="et"></h2><p>Falta un paso: mándale esta lista a tu fotógrafo. WhatsApp se abre con el mensaje escrito.</p><a class="b" id="wa" target="_blank" rel="noopener">Mandar por WhatsApp</a><textarea id="tx" readonly aria-label="Lista de fotos"></textarea><button class="s" id="cp">Copiar la lista</button><button class="s" id="ec">Seguir viendo</button></div></div>
+<script>{
+const F=["09831","09832","09833","09834","09835","09836","09837","09838","09839","09840","09841","09842","09843","09844","09845","09846","09847","09848","09849","09850","09851","09852","09853","09854","09855","09856","09857","09858","09859","09860","09861","09862","09863","09864","09865","09866","09867","09868","09869","09870","09871","09872","09873","09874","09875","09876","09877","09878","09879","09880","09881","09882","09883","09885","09886","09887","09888","09889","09890","09891","09892","09893","09894","09895","09896","09897","09898","09899","09900","09901","09902","09903","09904","09905","09906","09907","09908","09909","09910","09911","09912","09913","09914","09915","09916","09917","09918","09919","09920","09921","09922","09923","09924","09925","09926","09927","09928","09929","09930","09931","09932","09933","09934","09935","09936","09937","09938","09939","09940","09941","09942","09943","09944","09945","09946","09947","09948","09949","09950","09951","09952","09953","09954","09955","09956","09957","09958","09959","09960","09961","09962","09963","09964","09965","09966","09967","09968","09969","09970","09971","09972","09973","09974","09975","09976","09977","09978","09979","09980","09981","09982","09983","09984","09985","09986","09987","09988","09989","09990","09991","09992","09993","09994","09995","09996","09997","09998","09999","00001","00002","00003","00004","00005","00006","00007","00008","00009","00010","00011","00012","00013","00014","00015","00016","00017","00018","00019","00020","00021","00022","00023","00024","00025","00026","00027","00028","00029","00030","00031","00032","00033","00034","00035","00036","00037","00038","00039","00040","00041","00042","00043","00044","00045","00046","00047","00048","00049","00050","00051","00052","00053","00054","00055","00056","00057","00058","00059","00060","00061","00062","00063","00064","00065","00066","00067","00068","00069","00070","00071","00072","00073","00074","00075","00076","00077","00078","00079","00080","00081","00082","00083","00084","00085","00086","00087","00088","00089","00090","00091","00092","00093","00094","00095","00096","00097","00098","00099","00100","00101","00102","00103","00104","00105","00106","00107","00108","00109","00110","00111","00112","00113","00114","00115","00116","00117","00118","00119","00120","00121","00122","00123","00124","00125","00126","00127","00128","00129","00130","00131","00132","00133","00134","00135","00136","00137","00138","00139","00140","00141","00142","00143","00144","00145","00146","00147","00148","00149","00150","00151","00152","00153","00154","00155","00156","00157","00158","00159","00160","00161","00162","00163","00164","00165","00166","00167","00168","00169","00170","00171","00172","00173","00174","00175","00176","00177","00178","00179","00180","00181","00182","00183","00184","00185","00186","00187","00188","00189","00190","00191","00192","00193","00194","00195","00196","00197","00198","00199","00200","00201","00202","00203","00204","00205","00206","00207","00208","00209","00210","00211","00212","00213","00214","00215","00216","00217","00218","00219","00220","00221","00222","00223","00224","00225","00226","00227"],$=i=>document.getElementById(i),K='fotos-navidad-1';
+let fuera=new Set(),hist=[],tab=0,cur=null;
+try{const a=JSON.parse(localStorage.getItem(K)||'[]');fuera=new Set(a.filter(i=>F.includes(i)))}catch(e){}
+const N=20,packs={};
+const pack=p=>packs[p]??=fetch('p'+String(p).padStart(2,'0')+'.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(a=>Object.fromEntries(a.map(o=>[o.id,o.src]))).catch(e=>{delete packs[p];throw e});
+const foto=async i=>(await pack(Math.floor(F.indexOf(i)/N)))[i];
+const pon=async(im,i,n=0)=>{im.dataset.i=i;try{const s=await foto(i);if(im.dataset.i===i)im.src=s}catch(e){if(n<5)setTimeout(()=>{if(im.dataset.i===i)pon(im,i,n+1)},2000)}};
+const num=i=>i.slice(1),vis=()=>F.filter(i=>fuera.has(i)===(tab===1));
+$('g').innerHTML=F.map(i=>`<div class="t" id="p${i}"><button data-v="${i}" aria-label="Ver foto ${num(i)}"><img decoding="async" data-f="${i}" alt="Foto ${num(i)}"></button><span class="n">${num(i)}</span><button class="x" data-x="${i}"></button></div>`).join('');
+const pinta=()=>{for(const i of F){const o=fuera.has(i),t=$('p'+i);t.hidden=o!==(tab===1);t.classList.toggle('fuera',o);const x=t.lastChild;x.textContent=o?'↺':'✕';x.setAttribute('aria-label',(o?'Recuperar':'Eliminar')+' foto '+num(i))}
+ $('t0').textContent=`Me gustan ${F.length-fuera.size}`;$('t1').textContent=`Eliminadas ${fuera.size}`;[0,1].forEach(k=>$('t'+k).setAttribute('aria-pressed',tab===k));
+ $('un').hidden=!hist.length;$('nada').hidden=vis().length>0;$('nada').textContent=tab?'No has eliminado ninguna.':'Eliminaste todas. Recupera alguna en «Eliminadas».'};
+const cambia=i=>{fuera.has(i)?fuera.delete(i):fuera.add(i);try{localStorage.setItem(K,JSON.stringify([...fuera]))}catch(e){}pinta()};
+const ver=i=>{cur=i;if(!i){$('v').hidden=true;document.body.style.overflow='';return}
+ $('v').hidden=false;document.body.style.overflow='hidden';const l=vis(),k=l.indexOf(i);$('vi').removeAttribute('src');pon($('vi'),i);$('vi').alt='Foto '+num(i);$('vn').textContent=`Foto ${num(i)} · ${k+1} de ${l.length}`;
+ $('vx').textContent=tab?'Recuperar':'✕ No me gusta';$('vx').classList.toggle('r',tab===1);if(l[k+1])foto(l[k+1]).catch(()=>{})};
+const mueve=d=>{const l=vis(),n=l[l.indexOf(cur)+d];if(n)ver(n)};
+const lista=()=>{const r=[];let a=-9;F.forEach((i,k)=>{if(fuera.has(i))return;if(k===a+1&&i>F[a])r.at(-1)[1]=i;else r.push([i,i]);a=k});return r.map(([p,q])=>p===q?num(p):num(p)+'-'+num(q)).join(', ')};
+$('g').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.x){hist.push(b.dataset.x);cambia(b.dataset.x)}else ver(b.dataset.v)};
+$('t0').onclick=()=>{tab=0;pinta();scrollTo(0,0)};$('t1').onclick=()=>{tab=1;pinta();scrollTo(0,0)};
+$('un').onclick=()=>{const i=hist.pop();if(i)cambia(i)};
+$('vc').onclick=()=>ver(null);$('va').onclick=()=>mueve(-1);$('vs').onclick=()=>mueve(1);
+$('vx').onclick=()=>{const l=vis(),k=l.indexOf(cur),n=l[k+1]||l[k-1]||null;hist.push(cur);cambia(cur);ver(n)};
+let x0=null;$('vi').ontouchstart=e=>{x0=e.touches.length===1?e.touches[0].clientX:null};$('vi').ontouchend=e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>50)mueve(d<0?1:-1)};
+addEventListener('keydown',e=>{if(e.key==='Escape'){ver(null);$('e').hidden=true}else if(cur&&e.key==='ArrowRight')mueve(1);else if(cur&&e.key==='ArrowLeft')mueve(-1)});
+$('fin').onclick=async()=>{const n=F.length-fuera.size,m=n?`Fotos que me gustaron (${n} de ${F.length}):\n${lista()}`:'No me gustó ninguna foto.';$('et').textContent=n===1?'Te quedas con 1 foto':`Te quedas con ${n} fotos`;$('tx').value=m;$('cp').textContent='Copiar la lista';$('wa').href='https://wa.me/?text='+encodeURIComponent(m);$('e').hidden=false};
+$('ec').onclick=()=>{$('e').hidden=true};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('tx').value);$('cp').textContent='Lista copiada'}catch(e){$('tx').focus();$('tx').select();$('cp').textContent='Mantén presionado el texto para copiarlo'}};
+addEventListener('claude:export',e=>e.detail.setRows('#g',F.map(i=>({Foto:num(i),Estado:fuera.has(i)?'Eliminada':'Me gusta'}))));
+pinta();
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.unobserve(e.target);pon(e.target,e.target.dataset.f)}},{rootMargin:'600px'});
+document.querySelectorAll('img[data-f]').forEach(im=>io.observe(im));
+}</script></body></html>
